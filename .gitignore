@@ -1,0 +1,56 @@
+# ─────────────────────────────────────────
+#  RAMPUR AGMARKET INTELLIGENCE — .gitignore
+# ─────────────────────────────────────────
+
+# ── Credentials & Config ──
+config.py
+.env
+*.env
+
+# ── Raw Data (too large for GitHub) ──
+data/raw/
+data/processed/
+*.csv
+!outputs/insights/*.csv        # Allow exported insight CSVs
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# ── Jupyter Notebooks checkpoints ──
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Output Charts (regenerate with main.py) ──
+outputs/charts/
+
+# ── OS Files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDEs ──
+.vscode/
+.idea/
+*.suo
+*.user
+
+# ── Logs ──
+*.log
+logs/
+
+# ── Power BI temp files ──
+~*.pbix
+
+# ── Files not to push ──
+PowerBI/rampur_powerbi_guide.md
